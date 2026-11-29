@@ -1,0 +1,16 @@
+Date: 2026/11/29
+Status: Incomplete
+
+Objective: 
+
+
+Learned: 
+
+
+notes:
+HTTP (Hypertext transfer protocol)- Basically a set of rules used for communicating with web servers for the transmitting of webpage data like HTML, Images, Videos, etc.
+HTTPS (Hypertext transfer protocol secure) - HTTP but encrypted communication so people wont see what youre sending or receiving. Also gives you reassurance that you're talking to the correct web server (not always).
+
+
+Link: 
+https://tryhackme.com/room/httpindetail
