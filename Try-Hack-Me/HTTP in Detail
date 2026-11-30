@@ -1,11 +1,14 @@
 Date: 2026/11/29
-Status: Incomplete
+Status: Complete
 
 Objective: 
 Teach HTTP in detail.
 
 Learned: 
-What each part of an url means, 
+What each part of an url means.
+What headers are.
+How cookies work.
+What the HTTP status codes are.
 
 notes:
 HTTP (Hypertext transfer protocol)- Basically a set of rules used for communicating with web servers for the transmitting of webpage data like HTML, Images, Videos, etc.
@@ -53,8 +56,8 @@ Common request headers:
 Common response headers:
   Set-Cookie - Info to store which gets sent back to the web server on request.
   Cache-Control - How long to store the content of the repsone sin the browser's cache before it requests it again.
-  Content-Type
-  Content-Encoding
+  Content-Type - Tells the client what type of data is being returned, for example HTML, CSS, Images, PDF, etc. Using this header the browser then knows how to process the data.
+  Content-Encoding - What method has been sed to compress the data to make it smaller when sending it over the internet.
 
 Link: 
 https://tryhackme.com/room/httpindetail
