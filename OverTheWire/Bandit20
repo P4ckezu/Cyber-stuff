@@ -1,0 +1,14 @@
+Date: 2026/12/08
+Status: Incomplete
+
+Objective: 
+Learn how to use setuid binary in the homedirectory. The password for this level can be found in the usual place /etc/bandit_pass after using the setuid binary.
+
+Commands used:
+
+
+Thought process:
+
+
+Link: 
+https://overthewire.org/wargames/bandit/bandit20.html
