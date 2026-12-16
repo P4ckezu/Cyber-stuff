@@ -2,7 +2,7 @@
 
 **Date:** //
 
-## Goal
+## Objective
 
 
 ## Solution
