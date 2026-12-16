@@ -1,19 +1,17 @@
-# Room Name
+# Bandit — Level X → X+1
 
 **Date:** //
-**Status:**
 
----
-
-## Objective
+## Goal
 
 
-## Commands used
+## Solution
+
+Sentence on what you're doing:
+
 ```
-command - what it does
+command here
 ```
 
-## Thought process
-
-
-## Link
+## Notes
+What you learned or had to look up.
