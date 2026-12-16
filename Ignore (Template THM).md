@@ -1,7 +1,6 @@
 # Room Name
 
 **Date:** //
-**Status:** 
 
 ## Objective
 
