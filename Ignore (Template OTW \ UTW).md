@@ -1,19 +1,17 @@
 # Bandit — Level X → X+1
 
 **Date:** //
+**Status:** Complete
 
 ## Objective
 
 
-## Solution
-
-Sentence on what you're doing:
-
+## Commands used
 ```
 command here
 ```
 
-## Notes
-What you learned or had to look up.
+## Thought process
+
 
 ## Link
