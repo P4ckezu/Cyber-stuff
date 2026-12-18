@@ -1,4 +1,4 @@
-# Bounty Hunter
+# Bounty Hacker
 
 **Date:** 2026/12/18
 
