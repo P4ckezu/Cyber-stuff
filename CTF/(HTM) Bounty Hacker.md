@@ -14,6 +14,8 @@ A username plus a password list is a login attack, so that was a job for Hydra a
 sudo -l showed i could run tar as root with no password. Tar has a checkpoint feature that runs a command mid-archive, and if tar runs as root that command runs as root too. My first try ran without sudo so whoami still said my own user, adding sudo spawned a root shell.
 cd /root then cat root.txt gave the final flag.
 
+I really wasn't sure what to do at the tar part so i had to look it up i found GTFOBins.
+
 ```
 nmap -sV -sC <IP> - Scans for open ports, -sV finds service versions, -sC runs basic scripts.
 ftp <IP> - Connects to FTP, then i logged in as "anonymous" with a blank password.
