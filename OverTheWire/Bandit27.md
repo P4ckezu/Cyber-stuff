@@ -16,4 +16,4 @@ I had the bandit26 terminal open still from the last one and the text told me it
 The bandit27-do was a setuid binary owned by bandit27 so i could run commands with it as bandit27 so i checked the passwords and got it.
 
 ## Link
-https://overthewire.org/wargames/bandit/bandit26.html
+https://overthewire.org/wargames/bandit/bandit27.html
