@@ -4,7 +4,7 @@ NOT DONE YET
 **Date:** 2026/12/27  
 
 ## Objective
-Enumerate a web server to find a vulnerable CMS and the exploit that works against it. (Only halfway through the room, exploit and flags are next time.)
+Enumerate a web server to find a vulnerablility and the exploit that works against it. (Only halfway through the room, exploit and flags are next time.)
 
 ## Solution
 
